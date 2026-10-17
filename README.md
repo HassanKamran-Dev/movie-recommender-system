@@ -19,10 +19,10 @@ A content-based movie recommender web application built with **Python**, **Sciki
 
 ```text
 movie-recommender-system/
-├── artifacts/                  # Generated model artifacts (git-ignored)
+├── artifacts/                  # Generated model artifacts
 │   ├── movies.pkl              # Cleaned movies metadata DataFrame
 │   ├── movie_dict.pkl          # Serialized movie dictionary
-│   └── similarity.pkl          # Cosine similarity matrix (~46 MB)
+│   └── similarity.pkl          # Cosine similarity matrix (~46 MB, git-ignored)
 ├── data/                       # Dataset folder (git-ignored)
 │   ├── tmdb_5000_credits.csv   # Credits dataset (cast and crew)
 │   └── tmdb_5000_movies.csv    # Movies dataset (metadata and overviews)
