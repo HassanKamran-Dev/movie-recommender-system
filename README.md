@@ -62,7 +62,7 @@ Ensure you have **Python 3.10+** installed on your system.
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/movie-recommender-system.git
+git clone https://github.com/HassanKamran-Dev/movie-recommender-system.git
 cd movie-recommender-system
 ```
 
