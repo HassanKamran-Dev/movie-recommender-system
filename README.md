@@ -140,6 +140,10 @@ The application includes a public demo key to fetch movie posters out of the box
 
 ---
 
+Live Demo: https://movie-recommender-system-dbmooqv229nvbd33r9tkuh.streamlit.app/
+
+---
+
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
